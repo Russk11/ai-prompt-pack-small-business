@@ -4,7 +4,7 @@
 
 🎲 Guess the margin... then let AI draft the marketing. 30 free prompts from the full 300-prompt pack.
 
-**Full pack (300 prompts):** Etsy https://www.etsy.com/shop/PracticalAccounting · Gumroad https://practicalaccounting.gumroad.com/
+**Full pack (300 prompts) — $19.99 on Gumroad:** https://practicalaccounting.gumroad.com/l/gthncp
 
 Categories: Marketing, Social Media, Sales, Customer Service, Hiring & Team, Content Creation, Real Estate, Cleaning & Trades, Coaching & Wellness, Ecommerce (30 each in full pack).
 
